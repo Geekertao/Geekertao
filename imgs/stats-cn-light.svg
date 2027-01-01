@@ -54,7 +54,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 126.63398080771626;
+        stroke-dashoffset: 126.6407946557094;
       }
     }
   
@@ -144,12 +144,12 @@
         x="220" 
         y="12.5" 
         data-testid="stars"
-      >48</text>
+      >47</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
       
-      <text class="stat bold"  y="12.5">累计提交数（commit） (2026):</text>
+      <text class="stat bold"  y="12.5">累计提交数（commit） (2027):</text>
       <text 
         class="stat" 
         x="220" 
@@ -166,7 +166,7 @@
         x="220" 
         y="12.5" 
         data-testid="prs"
-      >15</text>
+      >17</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -188,7 +188,7 @@
         x="220" 
         y="12.5" 
         data-testid="contribs"
-      >15</text>
+      >14</text>
     </g>
   </g>
     </svg> 
